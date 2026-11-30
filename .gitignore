@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+.metro-cache/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ML model weights (auto-downloaded by ultralytics on first run)
+*.pt
+*.onnx
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Builds
+dist/
+build/
+.vercel/
+
+# Editors & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
